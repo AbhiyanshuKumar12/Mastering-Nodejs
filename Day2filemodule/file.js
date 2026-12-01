@@ -39,3 +39,4 @@ const fs = require("fs");
 
 // appending
 fs.appendFileSync("test.text","this is abhiyanshu who is getting appended \n");
+
